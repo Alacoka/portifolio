@@ -30,14 +30,6 @@ export function Projects() {
       tech: ["React", "Tailwind", "Firebase"],
       github: "https://github.com/Alacoka",
       live: "https://stockly-iota-seven.vercel.app/"
-    },
-    {
-      title: "Descabageek",
-      description: "Plataforma dinâmica de conteúdo voltada para cultura pop e geek, integrada a um CMS headless para fácil gerenciamento de artigos e notícias.",
-      image: img6,
-      tech: ["Next.js", "Tailwind", "Firebase", "API REST"],
-      github: "https://github.com/Alacoka/descabageek-web",
-      live: "https://www.descabageek.com"
     }
   ];
 

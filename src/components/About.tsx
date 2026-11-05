@@ -21,7 +21,7 @@ export function About() {
               Criação de interfaces de usuário responsivas e interativas utilizando as mais recentes tecnologias web.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
-              {['React', 'Vue.js', 'Angular'].map((tech) => (
+              {['React', 'TypeScript', 'Angular'].map((tech) => (
                 <span key={tech} className="px-3 py-1 text-sm font-medium bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300 rounded-full border border-purple-200 dark:border-purple-800/50">
                   {tech}
                 </span>

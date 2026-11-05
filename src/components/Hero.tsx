@@ -23,12 +23,12 @@ export function Hero() {
                 Ver Projetos
                 <ArrowRight className="ml-2" size={20} />
               </a>
-              <a
+              {/* <a
                 href="#contact"
                 className="inline-flex items-center px-6 py-3 rounded-full border-2 border-purple-600 text-purple-600 dark:text-purple-400 font-medium hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-colors"
               >
                 Fale Comigo
-              </a>
+              </a> */}
             </div>
           </div>
           <div className="relative">
