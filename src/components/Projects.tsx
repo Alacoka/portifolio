@@ -2,7 +2,6 @@ import { ExternalLink, Github } from 'lucide-react';
 import img5 from '../img/task.jpeg';
 import img3 from '../img/profile.jpg';
 import img4 from '../img/stockly.jpg';
-import img6 from '../img/descaba.jpg'
 
 export function Projects() {
   const projects = [
@@ -17,10 +16,10 @@ export function Projects() {
     },
     {
       title: "Site Portfólio",
-      description: ["Meu site portfólio pessoal, apresentando meus projetos, habilidades e experiência de forma elegante e responsiva.", <br />, "(Última atualização: 05/11/2026)"],
+      description: "Meu site portfólio pessoal, apresentando meus projetos, habilidades e experiência de forma elegante e responsiva.",
       image: img3,
       tech: ["React", "Tailwind", "Vite"],
-      github: "https://github.com/Alacoka/farmacia",
+      github: "https://github.com/Alacoka/portifolio",
       live: "https://portifolio-alacoque.vercel.app/",
     },
     {
@@ -28,7 +27,7 @@ export function Projects() {
       description: "Software gerenciador de estoque voltado para o ramo farmacêutico, controlando entradas e saídas de medicamentos, além de gerar relatórios.",
       image: img4,
       tech: ["React", "Tailwind", "Firebase"],
-      github: "https://github.com/Alacoka",
+      github: "https://github.com/Alacoka/farmacia",
       live: "https://stockly-iota-seven.vercel.app/"
     }
   ];
@@ -59,6 +58,7 @@ export function Projects() {
                     href={project.github}
                     className="flex items-center text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
                     target='_blank'
+                    rel='noreferrer'
                   >
                     <Github size={20} className="mr-2" />
                     Código
@@ -67,6 +67,7 @@ export function Projects() {
                     href={project.live}
                     className="flex items-center text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
                     target='_blank'
+                    rel='noreferrer'
                   >
                     <ExternalLink size={20} className="mr-2" />
                     Demo
