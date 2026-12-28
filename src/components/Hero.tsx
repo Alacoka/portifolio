@@ -1,5 +1,4 @@
 import { ArrowRight } from 'lucide-react';
-import profileImg from '../img/profile.jpg';
 
 export function Hero() {
   return (
@@ -25,18 +24,18 @@ export function Hero() {
                 Ver Projetos
                 <ArrowRight className="ml-2" size={20} />
               </a>
-              {/* <a
+              <a
                 href="#contact"
                 className="inline-flex items-center px-6 py-3 rounded-full border-2 border-purple-600 text-purple-600 dark:text-purple-400 font-medium hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-colors"
               >
                 Fale Comigo
-              </a> */}
+              </a>
             </div>
           </div>
           <div className="relative">
             <img
-              src={profileImg}
-              alt="Foto de Kawã Alacoque"
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+              alt="Espaço de trabalho do desenvolvedor"
               className="rounded-2xl shadow-2xl"
             />
             <div className="absolute -bottom-6 -right-6 w-72 h-72 bg-gradient-to-r from-purple-400 to-blue-500 rounded-full filter blur-3xl opacity-20 -z-10"></div>
