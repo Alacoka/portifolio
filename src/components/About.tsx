@@ -7,7 +7,7 @@ export function About() {
         <div className="text-center">
           <h2 className="text-3xl font-bold text-gray-900 dark:text-white">Sobre Mim</h2>
           <p className="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-            Apaixonado por criar aplicações web bonitas e funcionais que resolvem problemas do atual cenário do mercado de trabalho
+            Formado em Análise e Desenvolvimento de Sistemas, com três anos de experiência em suporte técnico N1/N2 e atuação atual com QA. Essa base me ajuda a construir software pensando em quem usa, em quem mantém e em como ele pode quebrar.
           </p>
         </div>
 

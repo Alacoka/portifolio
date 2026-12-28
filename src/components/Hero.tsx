@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react';
+import profileImg from '../img/profile.jpg';
 
 export function Hero() {
   return (
@@ -6,14 +7,15 @@ export function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white leading-tight">
+            <p className="text-lg font-medium text-purple-600 dark:text-purple-400">Olá, eu sou Kawã Alacoque</p>
+            <h1 className="mt-2 text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white leading-tight">
               Desenvolvedor
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-blue-500">
                 Full Stack Criativo
               </span>
             </h1>
             <p className="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-xl">
-              Transformando ideias em experiências digitais elegantes através de soluções web inovadoras e funcionais.
+              Formado em Análise e Desenvolvimento de Sistemas, com experiência em suporte técnico e QA. Construo aplicações web com React, TypeScript, Node.js e Java — do front-end à API.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a
@@ -33,8 +35,8 @@ export function Hero() {
           </div>
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
-              alt="Espaço de trabalho do desenvolvedor"
+              src={profileImg}
+              alt="Foto de Kawã Alacoque"
               className="rounded-2xl shadow-2xl"
             />
             <div className="absolute -bottom-6 -right-6 w-72 h-72 bg-gradient-to-r from-purple-400 to-blue-500 rounded-full filter blur-3xl opacity-20 -z-10"></div>
